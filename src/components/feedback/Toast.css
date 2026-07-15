@@ -1,0 +1,42 @@
+.toast {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 30;
+  width: min(390px, calc(100vw - 32px));
+  display: grid;
+  grid-template-columns: 26px 1fr 28px;
+  gap: 12px;
+  align-items: start;
+  padding: 16px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #dbe7f6;
+  box-shadow: 0 18px 40px rgba(27, 47, 84, 0.16);
+}
+
+.toast--success {
+  color: #166534;
+}
+
+.toast--warning {
+  color: #c2410c;
+}
+
+.toast strong,
+.toast p {
+  margin: 0;
+}
+
+.toast p {
+  color: #52617c;
+  margin-top: 4px;
+  line-height: 1.45;
+}
+
+.toast button {
+  border: 0;
+  background: transparent;
+  color: #8492aa;
+  cursor: pointer;
+}
